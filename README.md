@@ -1,4 +1,4 @@
-# Microfinance decision simulation code
+# Microfinance Decision Simulation Code for Balancing Microfinance Inclusion, Fairness, and Sustainability
 
 This folder contains the publishable experiment runner and the algorithm modules used by the microfinance experiments. The algorithm modules are preserved from the research implementation; `run_experiment.py` provides a single configuration-based interface for selecting them.
 
