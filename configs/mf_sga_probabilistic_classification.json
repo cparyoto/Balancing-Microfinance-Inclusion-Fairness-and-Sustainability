@@ -1,0 +1,30 @@
+{
+  "dataset": {
+    "name": "lending-club",
+    "path": "data/lending_club_preprocessed.npy"
+  },
+  "policy": "mf_sga",
+  "policy_options": {
+  "mf_sga_use_case": "probabilistic_classification"
+  },
+  "simulation": {
+    "periods": 500,
+    "applicants_per_period": [10, 10],
+    "trials": 100,
+    "training_limit": 100,
+    "seed": 0,
+    "randomize": false
+  },
+  "scenario": {
+    "missing_rates": [0.0],
+    "inclusion_factors": [0.0],
+    "fairness": {
+      "type": 1,
+      "feature_id": 10,
+      "attributes": [0.6326530612, 0.1428571429],
+      "target_ratio": 0.4
+    },
+    "fairness_factors": [0.2],
+    "group_lending_values": [false]
+  }
+}
